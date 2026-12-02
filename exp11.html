@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Inline, Internal and External CSS</title>
+  <!-- 3. External CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- 2. Internal CSS -->
+  <style>
+    .internal-box {
+      background-color: #e2e8f0;
+      color: #111111;
+      padding: 15px;
+      margin: 15px 0;
+      border: 1px solid #94a3b8;
+      font-family: Georgia, serif;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+    .typo-demo {
+      font-family: 'Courier New', monospace;
+      letter-spacing: 1px;
+      text-decoration: underline;
+      color: #1e3a8a;
+    }
+  </style>
+</head>
+<body>
+  <!-- 1. Inline CSS -->
+  <h1 style="color: darkred; text-align: center; text-transform: uppercase; border-bottom: 2px solid darkred; padding-bottom: 8px;">
+    Inline, Internal &amp; External CSS Demonstration
+  </h1>
+
+  <div class="internal-box">
+    <h3>Internal CSS Section</h3>
+    <p>This block is styled using Internal CSS placed inside the &lt;style&gt; tag in &lt;head&gt; using Georgia serif font, px units, and hex colors.</p>
+    <p class="typo-demo">This line demonstrates monospace typography, letter-spacing, and text-decoration.</p>
+  </div>
+
+  <div class="ext-card">
+    External CSS Section: This card is styled using an external stylesheet file (style.css) linked via &lt;link rel="stylesheet"&gt;.
+  </div>
+</body>
+</html>
