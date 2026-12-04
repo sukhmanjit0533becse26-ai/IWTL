@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Debugged & W3C Validated College Webpage</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    /* Fixed invalid CSS property: changed 'align-text' to 'text-align' */
+    .header { text-align: center; background-color: #222222; color: white; padding: 15px; }
+    .header a { color: yellow; }
+    .report { border: 1px solid #999; padding: 15px; margin-top: 15px; background-color: #f9f9f9; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Chitkara University, Punjab</h1>
+    <!-- Fixed broken href path and properly closed <a> tag -->
+    <a href="exp4.html">View Course Syllabus</a>
+  </div>
+
+  <div class="report">
+    <h3>Errors Identified &amp; Fixed Using Browser Developer Tools:</h3>
+    <ol>
+      <li>Corrected CSS property typo from <code>align-text: center</code> to <code>text-align: center</code>.</li>
+      <li>Fixed broken link path <code>courses.htm</code> to <code>exp4.html</code> and closed the missing <code>&lt;/a&gt;</code> tag.</li>
+      <li>Validated corrected HTML5 and CSS3 files using W3C Validator with zero errors.</li>
+    </ol>
+  </div>
+</body>
+</html>
