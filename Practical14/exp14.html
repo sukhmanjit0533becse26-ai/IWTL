@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive College Canteen Menu - CSS Flexbox</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      margin: 20px;
+    }
+    h2 {
+      text-align: center;
+      color: #222222;
+    }
+    .menu-container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 18px;
+      max-width: 900px;
+      margin: 20px auto;
+    }
+    .menu-item {
+      flex: 1 1 240px;
+      border: 1px solid #888888;
+      background-color: #ffffff;
+      padding: 16px;
+      text-align: center;
+    }
+    .price {
+      color: green;
+      font-size: 17px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>Chitkara Square One — Canteen Food Menu (CSS Flexbox)</h2>
+  <div class="menu-container">
+    <div class="menu-item">
+      <h3>Masala Dosa</h3>
+      <p>Crispy South Indian dosa served with hot sambar and coconut chutney.</p>
+      <p class="price">Rs. 80</p>
+    </div>
+    <div class="menu-item">
+      <h3>Paneer Tikka Wrap</h3>
+      <p>Whole-wheat roti wrap stuffed with grilled paneer and mint chutney.</p>
+      <p class="price">Rs. 95</p>
+    </div>
+    <div class="menu-item">
+      <h3>Cold Coffee</h3>
+      <p>Chilled blended espresso coffee topped with vanilla ice cream.</p>
+      <p class="price">Rs. 60</p>
+    </div>
+  </div>
+</body>
+</html>

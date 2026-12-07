@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors, Specificity and Inheritance</title>
+  <style>
+    /* Inherited properties applied to body */
+    body {
+      font-family: Arial, sans-serif;
+      color: #333333;
+      margin: 20px;
+      line-height: 1.6;
+    }
+    /* 1. Element Selector (Specificity: 0,0,1) */
+    p {
+      color: blue;
+      font-size: 15px;
+    }
+    /* 2. Class Selector (Specificity: 0,1,0) */
+    .class-style {
+      color: green;
+      font-weight: bold;
+    }
+    /* 3. ID Selector (Specificity: 1,0,0) */
+    #id-style {
+      color: darkred;
+      font-size: 17px;
+    }
+    /* 4. Combined Descendant Selector */
+    .profile-box span {
+      background-color: #fef08a;
+      padding: 2px 6px;
+      font-weight: bold;
+    }
+    /* 5. Attribute Selector */
+    input[type="email"] {
+      border: 2px solid #0284c7;
+      padding: 6px;
+      width: 240px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Student Profile — CSS Selectors, Specificity &amp; Inheritance</h2>
+  <div class="profile-box">
+    <p>1. Element Selector (p): Rendered in Blue (Specificity: 0,0,1).</p>
+    <p class="class-style">2. Class Selector (.class-style): Overrides Element Selector in Green (Specificity: 0,1,0).</p>
+    <p id="id-style" class="class-style">3. ID Selector (#id-style): Overrides both Class and Element in Dark Red (Specificity: 1,0,0).</p>
+    <div>4. Combined Selector (.profile-box span): Student Name is <span>Sukhmanjit Singh (Group G8)</span></div><br>
+    <label>5. Attribute Selector input[type="email"]: </label>
+    <input type="email" value="sukhmanjit@chitkara.edu.in">
+  </div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Product Card Layout - CSS Box Model</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 20px;
+    }
+    .cards-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+    .product-card {
+      box-sizing: border-box;
+      width: 310px;
+      padding: 20px;
+      margin: 10px;
+      border: 2px solid #999999;
+      background-color: #ffffff;
+      text-align: center;
+    }
+    .badge {
+      background-color: #fee2e2;
+      color: darkred;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .price {
+      color: green;
+      font-size: 18px;
+      font-weight: bold;
+      margin: 12px 0;
+    }
+    button {
+      background-color: #222222;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Product Cards (CSS Box Model &amp; box-sizing: border-box)</h2>
+  <div class="cards-wrapper">
+    <div class="product-card">
+      <span class="badge">LAPTOP</span>
+      <h3>Apple MacBook Air M5</h3>
+      <p>13-inch Liquid Retina Display, 16GB RAM, 512GB SSD Storage</p>
+      <p class="price">Price: Rs. 1,14,900</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product-card">
+      <span class="badge">ACCESSORY</span>
+      <h3>Kreo Hive 65 Keyboard</h3>
+      <p>65% RGB Mechanical Gaming Keyboard with Hot-Swappable Switches</p>
+      <p class="price">Price: Rs. 2,499</p>
+      <button>Buy Now</button>
+    </div>
+  </div>
+</body>
+</html>
