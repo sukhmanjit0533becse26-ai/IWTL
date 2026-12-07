@@ -1,60 +1,256 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Responsive College Canteen Menu - CSS Flexbox</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chitkara Square One — Canteen Menu (CSS Flexbox)</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      background-color: #f8fafc;
-      margin: 20px;
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f6f7f9;
+      color: #1f2937;
     }
-    h2 {
+
+    .page-header {
+      max-width: 1000px;
+      margin: 0 auto 28px;
       text-align: center;
-      color: #222222;
     }
+
+    .page-header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      color: #111827;
+    }
+
+    .page-header p {
+      margin: 0;
+      font-size: 14px;
+      color: #4b5563;
+    }
+
+    .menu-section {
+      max-width: 1000px;
+      margin: 0 auto 36px;
+    }
+
+    .section-title {
+      margin: 0 0 16px;
+      padding-bottom: 8px;
+      font-size: 21px;
+      color: #111827;
+      border-bottom: 2px solid #d1d5db;
+    }
+
     .menu-container {
       display: flex;
       flex-direction: row;
       flex-wrap: wrap;
-      justify-content: center;
+      justify-content: flex-start;
       align-items: stretch;
       gap: 18px;
-      max-width: 900px;
-      margin: 20px auto;
     }
+
     .menu-item {
-      flex: 1 1 240px;
-      border: 1px solid #888888;
+      flex: 1 1 260px;
+      max-width: 320px;
       background-color: #ffffff;
-      padding: 16px;
-      text-align: center;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
     }
-    .price {
-      color: green;
+
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .item-name {
+      margin: 0;
       font-size: 17px;
-      font-weight: bold;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .price {
+      font-size: 15px;
+      font-weight: 700;
+      color: #15803d;
+      white-space: nowrap;
+    }
+
+    .item-desc {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.45;
+      color: #4b5563;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 3px 8px;
+      font-size: 12px;
+      border-radius: 999px;
+      background-color: #eff6ff;
+      color: #1d4ed8;
+      align-self: flex-start;
     }
   </style>
 </head>
 <body>
-  <h2>Chitkara Square One — Canteen Food Menu (CSS Flexbox)</h2>
-  <div class="menu-container">
-    <div class="menu-item">
-      <h3>Masala Dosa</h3>
-      <p>Crispy South Indian dosa served with hot sambar and coconut chutney.</p>
-      <p class="price">Rs. 80</p>
+  <header class="page-header">
+    <h1>Chitkara Square One — Canteen Food Menu</h1>
+    <p>Organized by section using CSS Flexbox (`display: flex`, `flex-wrap: wrap`, `gap`, and `flex: 1 1 260px`)</p>
+  </header>
+
+  <section class="menu-section" aria-labelledby="snacks-heading">
+    <h2 id="snacks-heading" class="section-title">Snacks</h2>
+    <div class="menu-container">
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Paneer Tikka Wrap</h3>
+            <span class="price">₹85</span>
+          </div>
+          <p class="item-desc">Spiced grilled paneer cubes, crunchy onions, and mint chutney rolled in a soft tortilla.</p>
+        </div>
+        <span class="tag">Quick Bite</span>
+      </article>
+
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Crispy Veg Burger</h3>
+            <span class="price">₹65</span>
+          </div>
+          <p class="item-desc">Golden spiced potato-veggie patty with lettuce, tomato, and creamy mayo in a toasted bun.</p>
+        </div>
+        <span class="tag">Bestseller</span>
+      </article>
+
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Peri-Peri Fries</h3>
+            <span class="price">₹70</span>
+          </div>
+          <p class="item-desc">Crispy golden fries tossed in tangy peri-peri seasoning and served with garlic dip.</p>
+        </div>
+        <span class="tag">Sharing</span>
+      </article>
+
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Cold Coffee</h3>
+            <span class="price">₹60</span>
+          </div>
+          <p class="item-desc">Chilled frothy blended coffee topped with a hint of cocoa.</p>
+        </div>
+        <span class="tag">Beverage</span>
+      </article>
     </div>
-    <div class="menu-item">
-      <h3>Paneer Tikka Wrap</h3>
-      <p>Whole-wheat roti wrap stuffed with grilled paneer and mint chutney.</p>
-      <p class="price">Rs. 95</p>
+  </section>
+
+  <section class="menu-section" aria-labelledby="main-course-heading">
+    <h2 id="main-course-heading" class="section-title">Main Course</h2>
+    <div class="menu-container">
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Masala Dosa</h3>
+            <span class="price">₹90</span>
+          </div>
+          <p class="item-desc">Crisp golden rice crepe stuffed with spiced potato masala, served with sambar and coconut chutney.</p>
+        </div>
+        <span class="tag">South Indian</span>
+      </article>
+
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Paneer Butter Masala Thali</h3>
+            <span class="price">₹140</span>
+          </div>
+          <p class="item-desc">Rich tomato-butter paneer gravy paired with two butter rotis, steamed rice, dal, and salad.</p>
+        </div>
+        <span class="tag">Combo Meal</span>
+      </article>
+
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Veg Hakka Noodles</h3>
+            <span class="price">₹100</span>
+          </div>
+          <p class="item-desc">Wok-tossed noodles with shredded cabbage, bell peppers, carrots, and light soy seasoning.</p>
+        </div>
+        <span class="tag">Indo-Chinese</span>
+      </article>
+
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Chole Bhature</h3>
+            <span class="price">₹110</span>
+          </div>
+          <p class="item-desc">Slow-simmered spiced chickpea curry served with two fluffy fried bhature and pickled onions.</p>
+        </div>
+        <span class="tag">North Indian</span>
+      </article>
     </div>
-    <div class="menu-item">
-      <h3>Cold Coffee</h3>
-      <p>Chilled blended espresso coffee topped with vanilla ice cream.</p>
-      <p class="price">Rs. 60</p>
+  </section>
+
+  <section class="menu-section" aria-labelledby="desserts-heading">
+    <h2 id="desserts-heading" class="section-title">Desserts</h2>
+    <div class="menu-container">
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Hot Gulab Jamun (2 pcs)</h3>
+            <span class="price">₹50</span>
+          </div>
+          <p class="item-desc">Soft milk-solid dumplings soaked in warm cardamom and saffron sugar syrup.</p>
+        </div>
+        <span class="tag">Warm Sweet</span>
+      </article>
+
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Choco Fudge Brownie</h3>
+            <span class="price">₹75</span>
+          </div>
+          <p class="item-desc">Dense dark-chocolate brownie with a crackly top and rich fudge center.</p>
+        </div>
+        <span class="tag">Chocolate</span>
+      </article>
+
+      <article class="menu-item">
+        <div>
+          <div class="item-top">
+            <h3 class="item-name">Kesar Pista Kulfi</h3>
+            <span class="price">₹55</span>
+          </div>
+          <p class="item-desc">Traditional dense frozen dessert flavored with saffron threads and crushed pistachios.</p>
+        </div>
+        <span class="tag">Chilled</span>
+      </article>
     </div>
-  </div>
+  </section>
 </body>
 </html>
